@@ -1,0 +1,71 @@
+html[lang=en]{--book:"Source Serif 4",Georgia,serif;--sans:"Source Sans 3",system-ui,sans-serif}
+body{line-height:1.63;font-size:18px}
+.wordmark{font-family:var(--book);font-weight:600;letter-spacing:-.035em;font-size:24px}
+header nav{font-size:16px;gap:28px}
+#switch{font-size:14px;font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{grid-template-columns:56% 44%;padding:clamp(40px,4vw,61px) 0 clamp(47px,4.8vw,67px)}
+html[lang=en] h1{font-size:clamp(42px,5.05vw,66px);text-wrap:balance;letter-spacing:-.033em;line-height:1.07;font-weight:400;color:#172f2d;margin:19px 0 26px}
+html[lang=en] .edition{font-size:13px;font-weight:600;letter-spacing:.17em}
+.hero-copy p{line-height:1.55;font-size:clamp(18px,1.46vw,20px);max-width:27.6em;margin:.65em 0;text-wrap:pretty}
+.hero-copy p+p{max-width:25.8em}
+.actions{font-size:16px;gap:26px}
+a.cta{font-size:17px;font-weight:600;padding:11px 24px 12px}
+#resume,.where{font-size:15px}
+h2{font-size:28px;letter-spacing:-.024em}
+.stats{font-size:15px}
+.parts{gap:31px 5.25%}
+.part h3{font-size:18.2px;line-height:1.35;gap:12px}
+html[lang=en] .part h3{min-height:2.7em;align-items:first baseline}
+.part h3 small,.opening .number{font-size:14px;font-weight:600;letter-spacing:.04em}
+.part h3 span{text-wrap:pretty}
+.item{line-height:1.48;grid-template-columns:1.68em 1fr 16px}
+html[lang=en] .part a{font-size:17px}
+.item .number{font-size:15px}
+.item span{text-wrap:pretty}
+.endings{font-size:16px}
+#questions summary{font-size:19px;line-height:1.55}
+details p{font-size:17px;color:var(--text)}
+#about>div{line-height:1.67}
+@media(max-width:1110px){
+  main{grid-template-columns:57% 43%}
+  .parts{gap:26px 4%}.part h3{font-size:17px}
+  .hero-copy{padding-right:18px}
+  #questions summary{font-size:18px}
+}
+@media(max-width:900px){
+  header nav{gap:19px}
+  .actions{gap:17px}
+  a.cta{font-size:16px;padding:11px 17px}
+  html[lang=en] .part h3{min-height:0}
+  .wordmark{font-size:21px}
+  h2{font-size:25px}
+}
+@media(max-width:740px){
+  header{padding:18px 0}header nav{gap:15px;font-size:15px}
+  main{padding:33px 0 31px}
+  html[lang=en] h1{font-size:clamp(35px,9.78vw,52px);margin:14px 0 19px;line-height:1.08}
+  .hero-copy{padding:0}
+  .hero-copy p,.hero-copy p+p{font-size:17px;line-height:1.53;max-width:32em}
+  html[lang=en] .edition{font-size:12px}
+  .art{margin-top:28px;width:min(73%,280px)}
+  .actions{gap:25px;font-size:15px}
+  .opening .item{font-size:18px}
+  .part h3{font-size:17.5px}
+  .endings{gap:28px}
+  .hero-copy p:first-of-type{font-size:17px}
+  #about>div,#questions summary{font-size:17px}
+}
+@media(max-width:410px){
+  .wordmark{font-size:20px}header nav{gap:14px}
+  html[lang=en] .actions{font-size:15px;gap:20px}
+  html[lang=en] a.cta{font-size:15px;gap:12px;padding:10px 17px}
+  #switch{font-size:13px}
+}
+@media(max-width:360px){
+  header nav{gap:8px;font-size:14px}
+  .wordmark{font-size:18px}
+  html[lang=en] .actions{gap:16px}
+  html[lang=en] a.cta{gap:9px;padding:10px 14px}
+  html[lang=en] h1{font-size:10vw}
+}
+@media(max-width:317px){header .short:first-child{display:none}.actions{flex-wrap:wrap}}

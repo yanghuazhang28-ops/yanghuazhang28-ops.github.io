@@ -76,3 +76,10 @@ footer{font-size:12px}
 
 html[lang=en]{--book:Georgia,"Noto Serif","Liberation Serif",serif}
 @media(max-width:740px){summary{text-wrap:balance}}
+
+#switch{display:inline-block;border-radius:30px;border:1px solid var(--edge);padding:5px 16px;white-space:nowrap}
+#switch:hover{border-color:var(--accent)}
+@media(max-width:740px){#switch{padding:5px 12px}}
+@media(max-width:410px){#switch{padding:5px 10px}}
+@media(max-width:360px){#switch{padding-inline:9px}}
+@media(prefers-reduced-motion:reduce){a,button{transition:none}}

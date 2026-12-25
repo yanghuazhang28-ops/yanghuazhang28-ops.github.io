@@ -1,0 +1,149 @@
+html:root{--size:20px;--serif:"Source Serif 4",Georgia,"Noto Serif",serif;--sans:"Source Sans 3",system-ui,sans-serif}
+.brand{font-family:var(--serif);letter-spacing:-.025em;font-size:19px;font-weight:600}
+.bookname{letter-spacing:-.02em;font-weight:600}
+.utilities{font-size:15px;gap:7px}
+.bookname span:first-child{text-wrap:balance}
+.prose .kicker{font-size:13px;line-height:1.48;font-weight:600;text-transform:uppercase;letter-spacing:.14em;word-spacing:.22em}
+.prose h1{font:600 clamp(33px,3.07vw,46px)/1.13 var(--serif);letter-spacing:-.036em;text-wrap:balance;margin:13px 0 .86em}
+.prose{line-height:1.64;line-break:auto;overflow-wrap:break-word}
+.prose h2{font:600 1.37em/1.25 var(--serif);color:var(--ink);margin:1.96em 0 .79em;letter-spacing:-.02em;text-wrap:balance}
+.prose h2 .secno{font:600 .73em var(--sans);color:var(--warm);margin-right:.3em;letter-spacing:0}
+.prose h2 a.hash{white-space:nowrap;width:0;padding:0;overflow:visible;vertical-align:.05em;font-size:.68em;transform:translateX(7px)}
+.prose h3{font:italic 600 1.15em/1.35 var(--serif);color:var(--teal);margin:1.66em 0 .68em}
+.prose p{line-height:1.65;text-align:left;text-indent:0;margin:1.03em 0;text-wrap:pretty;font-kerning:normal}
+.prose h1+p,.prose h2+p,.prose h3+p{margin-top:0}
+.prose strong{font-weight:600}
+.prose .cross{text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--teal) 34%,transparent);text-underline-offset:.16em}
+.prose sup{padding-left:.08em;font-weight:600}
+.prose blockquote{margin:1.35em .1em 1.35em .3em;padding-left:1.25em;border-color:color-mix(in srgb,var(--teal) 60%, transparent)}
+.prose blockquote p{font-size:.96em;line-height:1.54}
+.prose blockquote p:only-child{font-size:1em}
+.prose .cap,.prose .expl{line-height:1.45;text-align:left}
+.prose .cap{margin:.28em 0 .18em}
+.prose .nt{font:.92em/1.59 var(--serif);color:var(--ink);padding-left:1.7em}
+.prose .nt li{position:relative;margin:1.2em 0}
+.prose .nt li>a:first-child{position:absolute;right:calc(100% + .4em);margin:0;font:600 .9em/1.78 var(--sans)}
+.prose .nt small{display:block;padding:0;font:600 .88em/1.6 var(--sans);margin-top:.24em}
+.prose [role=doc-endnotes] h2{font-size:1.22em}
+.prose .inside{line-height:1.5}
+.prose .works li{font:.94em/1.6 var(--serif);overflow-wrap:anywhere}
+.prose .works .back,.prose .works .doi{font-size:.88em}
+.prose .works .doi{display:inline-block;max-width:100%;overflow-wrap:anywhere}
+.prose dd a{font-size:.93em;font-weight:600;padding-right:1.08em}
+.prose dt{line-height:1.45;text-wrap:pretty}
+.prose dt+dd{margin-top:.16em}
+h2,.stitle,.home,button,.sectnav,.booknav,.turn,.turn a,footer{font-kerning:normal}
+#left,#right,.sectnav,.booknav{font-size:15px}
+#left,#right{padding-top:32px}
+#right{padding-right:7px}
+#page{max-width:695px;padding-top:45px}
+.stitle,.home{font-size:15px;margin-bottom:11px;gap:6px}
+.pt{font-size:13px;font-weight:600;line-height:1.32;letter-spacing:0;margin:16px 0 5px}
+.booknav a,.sectnav a{gap:7px;line-height:1.32}
+.booknav a b,.sectnav a b{text-wrap:pretty}
+.booknav a{padding-block:6px;padding-inline:6px;gap:6px}
+.booknav a span{font-size:.9em;min-width:18px}
+.sectnav a{padding:7px 0 7px 11px}
+.sectnav a span{min-width:1.62em}
+.sectnav,.letters{font-size:14.5px}
+.download{font-size:15px}
+.scrollbox{margin:1.8em 0 1.95em}
+table{font-size:.84em;line-height:1.38;text-align:left}
+td,th{min-width:0;padding:.78em .58em;vertical-align:middle;text-wrap:pretty}
+tbody th{border-top:0;font-weight:400;background:transparent;color:inherit}
+.six{font-size:.8em}
+.six th,.six td{padding-inline:.45em}
+.turn a{font-size:18px;line-height:1.35;text-wrap:pretty}
+.turn small,footer{font-size:15px}
+#finder .query input{font-size:17px}
+#findings b,#result-count{font-size:15px}
+#findings span{font-size:17px;line-height:1.55}
+#directory .stitle{font-size:16px}
+#directory .sectnav,#directory .booknav{font-size:16px}
+#directory .pt{font-size:14px}
+#prefs{width:min(390px,94vw)}
+.setting-line{font-size:17px}
+.step button,.switcher button{font-size:15px}
+#restore{font-size:15px}
+#picture .dhead{height:auto;flex:none;gap:8px}
+#picture .dhead h2{font-size:18px;line-height:1.34;padding:.8em 0}
+@media(max-width:1370px){
+ #left,.booknav,.sectnav{font-size:14.5px}
+ .pt{font-size:13px}.booknav a{line-height:1.29;padding-block:5px}
+}
+@media(min-width:1181px) and (max-width:1310px){
+ .layout{grid-template-columns:210px minmax(0,1fr) 173px;column-gap:3.56vw}
+}
+@media(max-width:1180px){
+ .utilities button{padding-inline:8px}
+ #left,.booknav{font-size:15px}
+ #page{padding-top:37px}
+ .bookname{font-size:16.5px}
+}
+@media(min-width:741px) and (max-width:1080px){
+ .utilities span,.utilities #d-open span{display:none}
+ .utilities button{min-width:36px;padding-inline:7px}
+}
+@media(min-width:741px) and (max-width:880px){
+ .brand{font-size:16px;gap:7px}.brand img{width:25px;height:25px}
+ .bookname{font-size:15.5px;letter-spacing:-.02em}
+ .mastwrap{padding-inline:3.1vw}
+}
+@media(max-width:740px){
+ html:root{--size:18.5px}
+ .bookname{font-size:clamp(13px,3.87vw,17px);line-height:1.1;letter-spacing:-.02em;white-space:normal;max-width:25em}
+ .bookname span:first-child{text-wrap:balance}
+ .mastwrap{gap:13px}
+ .prose .kicker{font-size:12px}
+ #page{padding-top:31px}
+ .prose h1{font-size:clamp(31px,7.83vw,40px);margin:.32em 0 .8em;line-height:1.12}
+ .prose h2{font-size:1.31em;line-height:1.22;margin-top:1.82em}
+ .prose h2 a.hash{transform:translateX(2px)}
+ .prose p{line-height:1.58;margin:.94em 0}
+ .prose blockquote{padding:0 .2em 0 .85em}
+ .prose .nt{padding-left:1.43em;font-size:.95em}
+ .prose .nt li>a:first-child{right:calc(100% + .3em)}
+ .prose figure{margin:1.6em -.47em}
+ .prose figcaption p,.prose .expl,.prose .cap{line-height:1.48;margin:.19em 0}
+ .prose figcaption{font-size:.86em;padding-inline:9px}
+ .scrollbox{margin-inline:-2vw;max-width:calc(100% + 4vw)}
+ table{font-size:clamp(14px,.8em,17px)}
+ .six{table-layout:auto;font-size:clamp(13px,.74em,16px)}
+ .six th:nth-child(n){width:auto}
+ .six th,.six td,td,th{padding:.76em .4em}
+ .turn a{font-size:16px}
+ .turn small,footer{font-size:14px}
+ .prose .works li{font-size:.97em}
+}
+@media(max-width:450px){
+ .bookname{max-width:14.6em}
+ .setting-line{gap:10px}
+ .step,.switcher{gap:4px}
+ #prefs .download{gap:3px;padding:3px}
+ #prefs .files{gap:6px}
+}
+@media(max-width:360px){
+ .mastwrap{gap:6px}
+ .bookname{font-size:12.6px}
+ .setting-line{font-size:15px}
+ .switcher button{font-size:14px;padding-inline:6px}
+}
+@media(max-width:326px){.bookname{font-size:12.2px}}
+@media print{
+ html:root{--size:11.5pt}
+ .prose p{line-height:1.48}
+ .prose h2 a.hash{display:none}
+ .scrollbox{overflow:visible;margin:1em 0;max-width:100%}
+ td,th{min-width:0;font-size:9pt;padding:.36em}
+}
+
+@media(max-width:392px){
+ .six{font-size:clamp(.66em,3.76vw,.74em)}
+ .six th,.six td{padding-inline:.235em}
+}
+@media(max-width:343px){
+ .four th,.four td{padding-inline:.23em}
+ .six th,.six td{padding-inline:.196em}
+ .scrollbox{margin-inline:-2.7vw;max-width:calc(100% + 5.4vw)}
+}
+@media print{table.six{font-size:9pt}.scrollbox{max-width:100%;margin-inline:0}}
