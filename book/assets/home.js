@@ -125,14 +125,15 @@ function keepLanguage() {
   if(scrollY>10) {
     sections.forEach((node,j)=>{
       const top=node.getBoundingClientRect().top;
-      if(top<=line||end && j===2 && top<innerHeight*.48) current=j;
+      if(top<=line || (end && j===sections.length-1)) current=j;
     });
   }
   nav.forEach((a,j)=>{
     if (current===j) a.setAttribute('aria-current','location');
     else a.removeAttribute('aria-current');
   });
-  const id=current===1?menu[selected].hash:current>=0?nav[current].hash:'';
+  const section=current>=0?nav[current].hash:'';
+  const id=section==='#questions'?menu[selected].hash:section;
   if(language.getAttribute('href')!==alternate+id)language.setAttribute('href',alternate+id);
 }
 let pending=false;
